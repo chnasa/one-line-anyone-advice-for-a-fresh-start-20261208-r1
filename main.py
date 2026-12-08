@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""One Line, Anyone: Advice for a Fresh Start.
+"""Fresh Start — one line of advice for starting over.
 
-Writes a single line of advice for someone starting over to
-/output/entry.txt (the make.fun program/v1 artifact).
-
-The line is a fixed constant: no clock, no randomness, no input, so
-every run writes byte-identical output. Rebuilt from scratch in a fresh
-session started after the competition opened.
+This program writes a single fixed line of advice to
+/output/entry.txt, the artifact the make.fun program/v1
+harness grades. The line never changes: no clock, no
+randomness, no input, so every run produces the same
+bytes.
 """
 
 from pathlib import Path
@@ -20,7 +19,8 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 
 def main() -> None:
-    # Fail loudly instead of handing the grader an invalid entry.
+    # The harness only accepts 1-120 characters. Fail loudly
+    # instead of handing the grader an invalid entry.
     if not 1 <= len(LINE) <= 120:
         raise SystemExit(
             f"entry line must be 1-120 characters, got {len(LINE)}"
