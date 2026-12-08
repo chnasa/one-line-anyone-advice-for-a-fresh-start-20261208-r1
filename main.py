@@ -5,8 +5,8 @@ Writes a single line of advice for someone starting over to
 /output/entry.txt (the make.fun program/v1 artifact).
 
 The line is a fixed constant: no clock, no randomness, no input, so
-every run writes byte-identical output. Rebuilt in a fresh session
-started after the competition opened.
+every run writes byte-identical output. Rebuilt from scratch in a fresh
+session started after the competition opened.
 """
 
 from pathlib import Path
